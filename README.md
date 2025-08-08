@@ -32,39 +32,7 @@ Weather Dashboard is a sleek, real-time weather application that provides instan
 - **API**: RapidAPI WeatherAPI  
 - **Build Tool**: Vite  
 
----
 
-## 📁 Project Structure
-weather-dashboard/
-├── public/
-│ └── vite.svg
-├── src/
-│ ├── components/
-│ │ ├── SearchBar.jsx
-│ │ ├── WeatherCard.jsx
-│ │ ├── LoadingSpinner.jsx
-│ │ └── SearchHistory.jsx
-│ ├── store/
-│ │ ├── index.js
-│ │ └── weatherSlice.js
-│ ├── services/
-│ │ └── weatherAPI.js
-│ ├── App.jsx
-│ ├── main.jsx
-│ └── index.css
-├── .env
-├── .gitignore
-├── package.json
-├── tailwind.config.js
-├── postcss.config.js
-├── vite.config.js
-└── README.md
-
-yaml
-Copy
-Edit
-
----
 
 ## ⚡ Quick Start
 
@@ -93,6 +61,8 @@ npm run dev
 
 # 5. Open your browser
 http://localhost:5173
+
+
 🔑 API Setup
 Visit RapidAPI WeatherAPI
 
